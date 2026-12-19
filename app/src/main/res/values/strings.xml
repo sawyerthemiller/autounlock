@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoUnlock</string>
+    <string name="xposed_description">Lets Android Auto past the "Communication error 8 — your car didn\'t pass Android Auto security checks" screen by accepting the head unit\'s certificate on the car link. Scope: Android Auto only.</string>
+</resources>

@@ -1,0 +1,12 @@
+*.iml
+.gradle/
+/local.properties
+.idea/
+.DS_Store
+build/
+/captures
+.externalNativeBuild
+.cxx
+
+# Decompiled Android Auto APK and tooling output — not part of this project's source.
+aa_apk_untrusted/
